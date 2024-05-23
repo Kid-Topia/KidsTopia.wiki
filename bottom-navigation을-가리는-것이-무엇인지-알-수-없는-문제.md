@@ -31,7 +31,7 @@ ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets -
 </pre>
 </details>
 
-![](![alt text](image.png))
+![](https://teamsparta.notion.site/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F83c75a39-3aba-4ba4-a792-7aefe4b07895%2F9064339e-c358-4d12-8582-b374eacfb826%2F073961cd-a14d-4af8-9c77-e2ef739200d6.png?table=block&id=59302a6e-c784-4f5f-97e7-825a0342b7cb&spaceId=83c75a39-3aba-4ba4-a792-7aefe4b07895&width=960&userId=&cache=v2)
 
 <details>
 <summary>참고</summary>
